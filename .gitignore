@@ -1,3 +1,5 @@
 node_modules
 .env
 .DS_Store
+railway_config.json
+sales_dashboard_env.txt
